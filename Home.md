@@ -18,5 +18,7 @@ git clone https://github.com/razvand/secure-programming-java.git
 
 This training is heavily based on the excellent [The CERT Oracle Secure Coding Standard for Java](https://www.amazon.com/Oracle-Secure-Standard-Software-Engineering/dp/0321803957). An up-to-date web version of the book is [here](https://wiki.sei.cmu.edu/confluence/display/java/SEI+CERT+Oracle+Coding+Standard+for+Java). Be sure to consult it for extensive coverage on writing secure Java code.
 
+Also check the [Secure Coding Guidelines for Java SE](https://www.oracle.com/technetwork/java/seccodeguide-139067.html).
+
 ## Chapters
 
