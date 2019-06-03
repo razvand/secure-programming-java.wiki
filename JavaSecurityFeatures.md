@@ -48,6 +48,10 @@ Enter the `02-java-security-features/mem-safety/` subfolder in the [repository](
 
 Enter the `02-java-security-features/strcpy/` subfolder in the [repository](https://github.com/razvand/secure-programming-java.git). Check the source code files. Then use `make` to compile all programs. See different methods of doing string copies and how the C variant of using strings can be abused.
 
+Use Python to provide a lenghty argument, such as
+
+   ./memory_cpp "$(python -c 'print "C"*1000')"
+
 ### Security Manager
 
 Enter the `02-java-security-features/security-manager/` subfolder in the [repository](https://github.com/razvand/secure-programming-java.git). Check the source code file. Find the issue with it, exploit the issue and then fix it to prevent it from happening again.
