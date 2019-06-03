@@ -50,7 +50,7 @@ Enter the `02-java-security-features/strcpy/` subfolder in the [repository](http
 
 Use Python to provide a lenghty argument, such as
 
-    ./memory_cpp "$(python -c 'print "C"*1000')"
+    ./strcpy_cpp "$(python -c 'print "C"*1000')"
 
 ### Security Manager
 
