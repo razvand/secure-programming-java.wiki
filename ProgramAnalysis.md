@@ -18,6 +18,8 @@ tools for automated analysis
 
 [Awesome Static Analysis Tools for Java](https://github.com/mre/awesome-static-analysis#java)
 
+[Awesome Java Security Resources](https://github.com/guardrailsio/awesome-java-security)
+
 ## Tasks
 
 ### CWE
