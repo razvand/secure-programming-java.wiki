@@ -36,6 +36,8 @@ Based on [NUM00](https://wiki.sei.cmu.edu/confluence/display/java/NUM00-J.+Detec
 
 ### C Issue
 
+Follow instrutions [here](http://koala.cs.pub.ro/training/wiki/secure-low-level-programming/capitole/07-intregi#smash-the-stack-wargame-level-7).
+
 ### Floating Point
 
 ### Big Decimal
