@@ -30,13 +30,13 @@ Download the JUnit jar file from [here](https://search.maven.org/search?q=g:juni
 
     javac -cp .:junit-4.13-beta-3.jar ArrayShiftTest.java
 
-The above error is because you haven't defined the `ArrayTest` class. Create a file named `ArrayTest.java` that defines the class properly; we use TDD so we first define the interface and the tests and then we implement. After properly creating the `ArrayTest` class recompile using the above command.
+We need properly fill the `ArrayTest.java` source code file that defines the class under test properly; we use TDD so we first define the interface and the tests and then we implement. Fill the `TODO` in `ArrayTest.java`. After properly creating the `ArrayTest` class recompile using the above command.
 
 To test it run:
 
     java -cp .:junit-4.13-beta-3.jar junit.textui.TestRunner ArrayShiftTest
 
-Add an `assertEquals()` call to the `testShiftOne()` method.
+Add an `assertEquals()` call to the `testShiftOne()` method that simply checks the output length.
 
 ### Update Test Example
 
