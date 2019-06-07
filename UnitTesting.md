@@ -48,7 +48,7 @@ Move the call to `as.shiftOne(inArray)` in the `setUp()` function. Now create te
 
 ### Even More
 
-Enter the `09-unit-testing/array/` subfolder in the [repository](https://github.com/razvand/secure-programming-java.git). Check the source code files.
+Enter the `09-unit-testing/array-mult/` subfolder in the [repository](https://github.com/razvand/secure-programming-java.git). Check the source code files.
 
 Fill the `TODO` items in `ArrayMultTest.java`. Then use them to test the program.
 
